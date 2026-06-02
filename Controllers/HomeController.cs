@@ -29,5 +29,14 @@ namespace WebApplication7.Controllers
            
             return View(vm);
         }
+        public IActionResult Details(int? id)
+        {
+            if (id is null)
+            {
+                return View();
+            }
+            Product product = _db.Products.FirstOrDefault(x => x.Id == id);
+            return View(product);
+        }
     }
 }

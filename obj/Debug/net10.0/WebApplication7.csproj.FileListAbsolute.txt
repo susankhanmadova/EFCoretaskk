@@ -192,3 +192,4 @@ C:\Users\Suzi\source\repos\WebApplication7\WebApplication7\bin\Debug\net10.0\run
 C:\Users\Suzi\source\repos\WebApplication7\WebApplication7\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\Suzi\source\repos\WebApplication7\WebApplication7\obj\Debug\net10.0\WebApplication7.csproj.AssemblyReference.cache
 C:\Users\Suzi\source\repos\WebApplication7\WebApplication7\obj\Debug\net10.0\WebAppli.3A2E5FF3.Up2Date
+C:\Users\Suzi\source\repos\WebApplication7\WebApplication7\obj\Debug\net10.0\WebApplication7.sourcelink.json
